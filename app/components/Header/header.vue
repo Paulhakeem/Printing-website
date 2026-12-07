@@ -1,238 +1,199 @@
 <template>
-  <div
-    class="relative w-full mx-auto overflow-hidden bg-white dark:bg-gray-900"
+  <section
+    class="relative overflow-hidden bg-gradient-to-b from-white via-[#eefbfc] to-white dark:from-gray-950 dark:via-gray-900 dark:to-gray-950"
   >
-    <!-- Animated Background -->
-    <div class="absolute inset-0 opacity-5 sm:opacity-10">
+    <!-- Decorative background -->
+    <div
+      class="pointer-events-none absolute inset-0 overflow-hidden"
+      aria-hidden="true"
+    >
       <div
-        class="absolute top-0 left-0 w-40 h-40 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-[#5cc6d0] rounded-full mix-blend-multiply filter blur-3xl animate-blob"
+        class="absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#5cc6d0]/20 blur-3xl sm:h-96 sm:w-96"
       ></div>
       <div
-        class="absolute top-0 right-0 w-40 h-40 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-2000"
-      ></div>
-      <div
-        class="absolute bottom-0 left-1/2 w-40 h-40 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl animate-blob animation-delay-4000"
+        class="absolute -right-24 top-1/3 h-72 w-72 rounded-full bg-purple-500/15 blur-3xl sm:h-96 sm:w-96"
       ></div>
     </div>
 
-    <!-- Slides wrapper -->
     <div
-      class="flex ease-in-out"
-      :class="{ 'transition-transform duration-700': !isResetting }"
-      :style="{ transform: `translateX(-${currentIndex * 100}%)` }"
+      class="relative mx-auto max-w-7xl px-5 py-14 sm:px-8 sm:py-16 lg:px-12 lg:py-24"
     >
-      <div
-        v-for="(slide, index) in slides"
-        :key="index"
-        class="w-full flex-shrink-0 h-screen min-h-[50vh] sm:min-h-[65vh] lg:min-h-[80vh] bg-center bg-cover relative overflow-hidden"
-        :style="{ backgroundImage: `url(${slide.image})` }"
-      >
-        <!-- Gradient Overlay -->
-        <div
-          class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"
-        ></div>
-
-        <!-- Content -->
-        <div
-          class="relative h-full w-full flex flex-col justify-center items-start text-left text-white px-3 sm:px-6 md:px-8 lg:px-16 py-4 sm:py-6 md:py-8 max-w-7xl mx-auto"
-        >
-          <div class="space-y-3 sm:space-y-4 md:space-y-6 animate-fade-in-up">
+      <div class="grid items-center gap-14 lg:grid-cols-2 lg:gap-16">
+        <!-- Copy -->
+        <div data-aos="fade-up">
+          <!-- Brand chip -->
+          <div
+            class="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1.5 shadow-sm ring-1 ring-gray-200 dark:bg-gray-800 dark:ring-white/10"
+          >
             <NuxtImg
-              v-if="slide.src"
-              :src="slide.src"
-              alt="logo"
-              class="mb-3 sm:mb-4 md:mb-6 size-24 sm:size-28 md:size-36 lg:size-40 object-contain drop-shadow-lg"
+              src="/logo/logo.png"
+              alt="Success Prints logo"
+              class="h-6 w-6 object-contain"
             />
-            <div>
-              <h2
-                class="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold mb-2 sm:mb-3 md:mb-4 text-white drop-shadow-lg leading-tight"
-              >
-                {{ slide.title }}
-              </h2>
-              <div
-                class="h-0.5 sm:h-1 w-12 sm:w-16 lg:w-20 gradient-primary rounded-full mb-3 sm:mb-4 md:mb-6"
-              ></div>
+            <span
+              class="text-xs font-semibold uppercase tracking-[0.18em] text-gray-600 dark:text-gray-300"
+            >
+              Success Prints
+            </span>
+          </div>
+
+          <h1
+            class="mt-6 text-[clamp(2.1rem,5vw,3.75rem)] font-bold leading-[1.08] tracking-tight text-gray-900 dark:text-white"
+          >
+            Printing that makes your brand
+            <span
+              class="bg-gradient-to-r from-[#5cc6d0] via-[#4aa9d8] to-purple-600 bg-clip-text text-transparent"
+            >
+              stand out
+            </span>
+          </h1>
+
+          <p
+            class="mt-5 max-w-xl text-base leading-relaxed text-gray-600 dark:text-gray-300 sm:text-lg"
+          >
+            From logo printing and large-format banners to labels, stickers and
+            custom apparel — we bring your brand to life with sharp, vibrant
+            results every time.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
+            <NuxtLink
+              to="/contacts"
+              class="btn-primary inline-flex items-center gap-2 text-sm sm:text-base"
+            >
+              Get a Free Quote
+              <Icon name="tabler:arrow-right" class="h-4 w-4 sm:h-5 sm:w-5" />
+            </NuxtLink>
+            <NuxtLink
+              to="/Services"
+              class="inline-flex items-center gap-2 rounded-lg border-2 border-[#5cc6d0] px-5 py-3 text-sm font-semibold text-[#2b9aa2] transition hover:bg-[#5cc6d0] hover:text-white active:scale-95 dark:text-[#7fd7df] sm:px-6 sm:text-base"
+            >
+              Explore Services
+            </NuxtLink>
+          </div>
+
+          <!-- Trust row -->
+          <div
+            class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4 sm:gap-x-8"
+          >
+            <div class="flex items-center gap-2">
+              <div class="flex text-[#f5a623]">
+                <Icon
+                  v-for="n in 5"
+                  :key="n"
+                  name="tabler:star-filled"
+                  class="h-4 w-4"
+                />
+              </div>
+              <span class="text-sm text-gray-600 dark:text-gray-300">
+                <strong class="text-gray-900 dark:text-white">4.8/5</strong>
+                from 1,000+ reviews
+              </span>
             </div>
-            <p
-              class="text-sm sm:text-base md:text-lg lg:text-2xl mb-4 sm:mb-6 md:mb-8 max-w-sm sm:max-w-md md:max-w-xl lg:max-w-2xl text-gray-100 font-light drop-shadow-md"
+            <div
+              class="hidden h-8 w-px bg-gray-200 dark:bg-white/10 sm:block"
+            ></div>
+            <div
+              class="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-300"
             >
-              {{ slide.description }}
-            </p>
-            <a
-              :href="slide.buttonLink"
-              class="btn-primary inline-block w-fit text-xs sm:text-sm md:text-base"
+              <Icon name="tabler:users" class="h-5 w-5 text-[#5cc6d0]" />
+              <span>
+                <strong class="text-gray-900 dark:text-white">2,500+</strong>
+                happy clients
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Image mosaic -->
+        <div data-aos="fade-left" class="relative">
+          <div class="grid grid-cols-2 gap-3 sm:gap-4">
+            <!-- Main image -->
+            <div
+              class="group relative col-span-2 aspect-[16/10] overflow-hidden rounded-2xl shadow-xl"
             >
-              {{ slide.buttonText }}
-            </a>
+              <NuxtImg
+                src="/images/large_format_printer.jpg"
+                alt="Large format printing machine"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="eager"
+                fetchpriority="high"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent"
+              ></div>
+              <p
+                class="absolute bottom-3 left-3 text-sm font-semibold text-white drop-shadow sm:bottom-4 sm:left-4 sm:text-base"
+              >
+                Large Format Printing
+              </p>
+            </div>
+
+            <!-- Secondary image -->
+            <div
+              class="group relative aspect-square overflow-hidden rounded-2xl shadow-lg"
+            >
+              <NuxtImg
+                src="/images/label_printer.jpeg"
+                alt="Custom label printing"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+              ></div>
+              <p
+                class="absolute bottom-2.5 left-2.5 text-xs font-semibold text-white drop-shadow sm:bottom-3 sm:left-3 sm:text-sm"
+              >
+                Labels & Stickers
+              </p>
+            </div>
+
+            <!-- Secondary image -->
+            <div
+              class="group relative aspect-square overflow-hidden rounded-2xl shadow-lg"
+            >
+              <NuxtImg
+                src="/images/t-shirt_printer.jpg"
+                alt="Custom t-shirt printing"
+                class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
+              ></div>
+              <p
+                class="absolute bottom-2.5 left-2.5 text-xs font-semibold text-white drop-shadow sm:bottom-3 sm:left-3 sm:text-sm"
+              >
+                T-shirts & Bags
+              </p>
+            </div>
+          </div>
+
+          <!-- Floating experience card -->
+          <div
+            class="absolute -bottom-6 right-2 flex items-center gap-3 rounded-2xl bg-white p-3.5 shadow-2xl ring-1 ring-gray-100 dark:bg-gray-900 dark:ring-white/10 sm:-right-4 sm:p-4"
+          >
+            <div
+              class="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-[#5cc6d0] to-purple-500 text-white"
+            >
+              <Icon name="tabler:award" class="h-6 w-6" />
+            </div>
+            <div>
+              <p
+                class="text-base font-bold leading-none text-gray-900 dark:text-white sm:text-lg"
+              >
+                10+ Years
+              </p>
+              <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">
+                Industry experience
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </div>
-
-    <!-- Navigation dots -->
-    <div
-      class="absolute bottom-3 sm:bottom-4 md:bottom-6 lg:bottom-8 left-3 sm:left-4 md:left-6 lg:left-8 flex gap-1.5 sm:gap-2 md:gap-3 z-20"
-    >
-      <button
-        v-for="(slide, index) in slidesData"
-        :key="index"
-        @click="currentIndex = index"
-        :class="[
-          'transition-all duration-300',
-          currentIndex % slidesData.length === index
-            ? 'w-6 sm:w-7 md:w-8 h-2 sm:h-2.5 md:h-3 bg-[#5cc6d0]'
-            : 'w-2 sm:w-2.5 md:w-3 h-2 sm:h-2.5 md:h-3 bg-white/50 hover:bg-white/75',
-        ]"
-        class="rounded-full"
-        :aria-label="`Go to slide ${index + 1}`"
-      ></button>
-    </div>
-
-    <!-- Navigation arrows -->
-    <button
-      @click="previousSlide"
-      class="absolute left-2 sm:left-3 md:left-4 top-1/2 -translate-y-1/2 z-20 bg-white/20 hover:bg-white/40 text-white p-1.5 sm:p-2 md:p-3 rounded-full transition-all duration-300 backdrop-blur-sm"
-      aria-label="Previous slide"
-    >
-      <Icon
-        name="tabler:chevron-left"
-        class="w-4 sm:w-5 md:w-6 h-4 sm:h-5 md:h-6"
-      />
-    </button>
-    <button
-      @click="nextSlide"
-      class="absolute right-2 sm:right-3 md:right-4 top-1/2 -translate-y-1/2 z-20 bg-white/20 hover:bg-white/40 text-white p-1.5 sm:p-2 md:p-3 rounded-full transition-all duration-300 backdrop-blur-sm"
-      aria-label="Next slide"
-    >
-      <Icon
-        name="tabler:chevron-right"
-        class="w-4 sm:w-5 md:w-6 h-4 sm:h-5 md:h-6"
-      />
-    </button>
-  </div>
+  </section>
 </template>
 
-<script setup>
-const slidesData = [
-  {
-    image: "/images/logo2.jpg",
-    src: "/logo/logo.png",
-    title: "Logo Printing",
-    description:
-      "Professional logo printing services to elevate your brand identity",
-    buttonText: "Get Started",
-    buttonLink: "/contacts",
-  },
-  {
-    image: "/images/large_format_printer.jpg",
-    src: "/logo/logo.png",
-    title: "Large Format Printing",
-    description:
-      "High-quality large format printing for banners, posters, and displays",
-    buttonText: "Get Started",
-    buttonLink: "/contacts",
-  },
-  {
-    image: "/images/label_printer.jpeg",
-    src: "/logo/logo.png",
-    title: "Labels & Stickers",
-    description:
-      "Custom labels and stickers designed to make your brand stand out",
-    buttonText: "Get Started",
-    buttonLink: "/contacts",
-  },
-  {
-    image: "/images/t-shirt_printer.jpg",
-    src: "/logo/logo.png",
-    title: "T-shirts & Bags Printing",
-    description:
-      "Premium custom apparel and merchandise printing for any occasion",
-    buttonText: "Get Started",
-    buttonLink: "/contacts",
-  },
-];
-
-// Create infinite carousel by adding first slide at the end
-const slides = computed(() => [...slidesData, slidesData[0]]);
-
-const currentIndex = ref(0);
-const isResetting = ref(false);
-let interval;
-
-const nextSlide = () => {
-  currentIndex.value++;
-  // When reaching the cloned slide, instantly reset without showing other slides
-  if (currentIndex.value === slides.value.length - 1) {
-    setTimeout(() => {
-      isResetting.value = true;
-      // Use requestAnimationFrame to ensure the no-transition state is applied before the reset
-      requestAnimationFrame(() => {
-        currentIndex.value = 0;
-        requestAnimationFrame(() => {
-          isResetting.value = false;
-        });
-      });
-    }, 700); // Match the slide transition duration
-  }
-};
-
-const previousSlide = () => {
-  if (currentIndex.value === 0) {
-    currentIndex.value = slidesData.length - 1;
-  } else {
-    currentIndex.value--;
-  }
-};
-
-onMounted(() => {
-  interval = setInterval(() => {
-    nextSlide();
-  }, 4000);
-});
-
-onUnmounted(() => {
-  clearInterval(interval);
-});
-</script>
-
-<style scoped>
-@keyframes animate-fade-in-up {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.animate-fade-in-up {
-  animation: animate-fade-in-up 0.6s ease-out;
-}
-
-@keyframes animate-blob {
-  0%,
-  100% {
-    transform: translate(0, 0) scale(1);
-  }
-  33% {
-    transform: translate(30px, -50px) scale(1.1);
-  }
-  66% {
-    transform: translate(-20px, 20px) scale(0.9);
-  }
-}
-
-.animate-blob {
-  animation: animate-blob 7s infinite;
-}
-
-.animation-delay-2000 {
-  animation-delay: 2s;
-}
-
-.animation-delay-4000 {
-  animation-delay: 4s;
-}
-</style>
+<script setup></script>
