@@ -23,4 +23,16 @@
   </main>
 </template>
 
-<script setup></script>
+<script setup>
+useSeoMeta({
+  title: "Printing and Branding Services",
+  description:
+    "Explore Skywork printing services in Mombasa, including business cards, banners, signage, labels, apparel, packaging, and custom branding.",
+  ogTitle: "Printing & Branding Services",
+  ogDescription:
+    "Discover print products and branding solutions tailored to your business.",
+  ogType: "website",
+  ogImage: "/images/machine.jpg",
+  twitterCard: "summary_large_image",
+});
+</script>

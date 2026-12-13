@@ -15,4 +15,16 @@
   </div>
 </template>
 
-<script setup></script>
+<script setup>
+useSeoMeta({
+  title: "Printing & Branding Services in Mombasa",
+  description:
+    "Skywork Printing & Branding creates business cards, banners, signage, packaging, apparel, and custom branding for businesses in Mombasa.",
+  ogTitle: "Skywork Printing & Branding",
+  ogDescription:
+    "Professional printing and branding solutions designed to help your business stand out.",
+  ogType: "website",
+  ogImage: "/logo/skywork.png",
+  twitterCard: "summary_large_image",
+});
+</script>

@@ -79,4 +79,16 @@
   </main>
 </template>
 
-<script setup></script>
+<script setup>
+useSeoMeta({
+  title: "About Skywork",
+  description:
+    "Learn about Skywork Printing & Branding, a Mombasa creative team helping small and growing businesses stand out through design and print.",
+  ogTitle: "About Skywork Printing & Branding",
+  ogDescription:
+    "Creative printing and branding solutions for businesses in Mombasa.",
+  ogType: "website",
+  ogImage: "/images/machine.jpg",
+  twitterCard: "summary_large_image",
+});
+</script>

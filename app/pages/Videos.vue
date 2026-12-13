@@ -219,6 +219,18 @@
 <script setup>
 import ImagesVideos from "~/components/Images/imagesVideos.vue";
 
+useSeoMeta({
+  title: "Videos and Print Portfolio",
+  description:
+    "View Skywork Printing & Branding behind-the-scenes videos and project images from our printing and branding work in Mombasa.",
+  ogTitle: "Printing Work, Videos & Portfolio",
+  ogDescription:
+    "Explore our printing, signage, apparel, packaging, and branding portfolio.",
+  ogType: "website",
+  ogImage: "/images/big_machine.jpg",
+  twitterCard: "summary_large_image",
+});
+
 const videoRef = ref(null);
 const videoReady = ref(false);
 const isPlaying = ref(true);
