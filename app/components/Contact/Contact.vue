@@ -1,243 +1,242 @@
 <template>
-  <div
-    class="bg-gradient-to-b from-gray-50 to-white dark:from-gray-800 dark:to-gray-900 py-16 lg:py-24"
-  >
-    <!-- Container -->
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Header -->
-      <div class="text-center mb-16" data-aos="fade-up">
-        <span
-          class="inline-block px-4 py-2 bg-gradient-to-r from-[#5cc6d0]/20 to-purple-500/20 rounded-full text-[#5cc6d0] font-semibold text-sm mb-4"
-        >
-          GET IN TOUCH
-        </span>
-        <h2
-          class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-gray-900 via-[#5cc6d0] to-purple-600 bg-clip-text text-transparent dark:from-white dark:via-[#5cc6d0] dark:to-purple-400 mb-4"
-        >
-          Let's Create Something Amazing
+  <section class="relative isolate overflow-hidden py-16 lg:py-24">
+    <div class="absolute inset-0 -z-20 bg-[#f4f8f8] dark:bg-gray-950"></div>
+    <div class="absolute left-0 top-0 -z-10 h-72 w-72 -translate-x-1/2 -translate-y-1/3 rounded-full bg-[#5cc6d0]/20 blur-3xl"></div>
+    <div class="absolute bottom-0 right-0 -z-10 h-80 w-80 translate-x-1/3 translate-y-1/3 rounded-full bg-[#ffb703]/15 blur-3xl"></div>
+
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="mb-10 max-w-3xl" data-aos="fade-up">
+        <div class="mb-4 flex items-center gap-3">
+          <span class="h-px w-10 bg-[#5cc6d0]"></span>
+          <p class="text-sm font-bold uppercase tracking-[0.24em] text-[#16818a] dark:text-[#75dae3]">
+            Start a conversation
+          </p>
+        </div>
+        <h2 class="text-4xl font-black leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl dark:text-white">
+          Let’s turn your <span class="text-[#23a8b2]">idea into print.</span>
         </h2>
-        <p class="text-gray-600 dark:text-gray-300 text-lg max-w-2xl mx-auto">
-          Have a question or ready to get started? We'd love to hear from you!
+        <p class="mt-5 max-w-2xl text-lg leading-8 text-slate-600 dark:text-slate-300">
+          Share your brief, upload a design, or ask for a quick quote. Our team is ready to help.
         </p>
       </div>
 
-      <!-- Grid -->
-      <div class="grid md:grid-cols-2 gap-12 lg:gap-16">
-        <!-- Contact Information -->
-        <div data-aos="fade-up" class="space-y-8">
-          <div>
-            <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">
-              Contact Information
-            </h3>
-            <p class="text-gray-600 dark:text-gray-300 mb-8">
-              Get in touch with us through any of these channels. We're
-              available Monday to Friday, 9 AM to 6 PM.
-            </p>
-          </div>
+      <div
+        class="overflow-hidden rounded-[2rem] border border-white/80 bg-white shadow-[0_24px_80px_-32px_rgba(15,23,42,0.35)] dark:border-slate-800 dark:bg-slate-900"
+        data-aos="fade-up"
+        data-aos-delay="100"
+      >
+        <div class="grid lg:grid-cols-[0.85fr_1.15fr]">
+          <aside class="relative overflow-hidden bg-[#102b33] px-6 py-9 text-white sm:px-9 sm:py-10 lg:px-10">
+            <div class="absolute -right-16 -top-16 h-52 w-52 rounded-full border-[34px] border-[#5cc6d0]/10"></div>
+            <div class="absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-[#5cc6d0]/10 blur-xl"></div>
 
-          <!-- Contact Items -->
-          <div class="space-y-6">
-            <!-- Phone -->
-            <div
-              class="flex items-start gap-4 p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-[#5cc6d0] hover:shadow-lg transition-all duration-300"
-            >
-              <div class="flex-shrink-0">
-                <div
-                  class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-[#5cc6d0]/20 to-purple-500/20"
-                >
-                  <Icon name="tabler:phone" class="text-2xl text-[#5cc6d0]" />
-                </div>
-              </div>
-              <div>
-                <h4 class="font-semibold text-gray-900 dark:text-white mb-1">
-                  Phone
-                </h4>
+            <div class="relative">
+              <p class="text-xs font-bold uppercase tracking-[0.22em] text-[#79d4dc]">Contact us</p>
+              <h3 class="mt-3 text-3xl font-bold">We’d love to hear from you.</h3>
+              <p class="mt-3 max-w-md leading-7 text-slate-300">
+                Monday to Friday, 8:00 AM – 6:00 PM
+              </p>
+
+              <div class="mt-8 space-y-3">
                 <a
                   href="tel:+254719283858"
-                  class="text-gray-600 dark:text-gray-300 hover:text-[#5cc6d0] transition-colors"
+                  class="contact-card group"
                 >
-                  +254 719 283 858
+                  <span class="contact-icon">
+                    <Icon name="tabler:phone" class="text-xl" />
+                  </span>
+                  <span>
+                    <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Call us</span>
+                    <span class="mt-1 block font-bold text-white">+254 719 283 858</span>
+                  </span>
+                  <Icon name="tabler:arrow-up-right" class="ml-auto text-slate-500 transition group-hover:text-[#79d4dc]" />
                 </a>
-              </div>
-            </div>
 
-            <!-- Email -->
-            <div
-              class="flex items-start gap-4 p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-[#5cc6d0] hover:shadow-lg transition-all duration-300"
-            >
-              <div class="flex-shrink-0">
-                <div
-                  class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-[#5cc6d0]/20 to-purple-500/20"
-                >
-                  <Icon name="tabler:mail" class="text-2xl text-[#5cc6d0]" />
-                </div>
-              </div>
-              <div>
-                <h4 class="font-semibold text-gray-900 dark:text-white mb-1">
-                  Email
-                </h4>
                 <a
                   href="mailto:skywork021@gmail.com"
-                  class="text-gray-600 dark:text-gray-300 hover:text-[#5cc6d0] transition-colors"
+                  class="contact-card group"
                 >
-                  skywork021@gmail.com
+                  <span class="contact-icon">
+                    <Icon name="tabler:mail" class="text-xl" />
+                  </span>
+                  <span class="min-w-0">
+                    <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Email us</span>
+                    <span class="mt-1 block truncate font-bold text-white">skywork021@gmail.com</span>
+                  </span>
+                  <Icon name="tabler:arrow-up-right" class="ml-auto shrink-0 text-slate-500 transition group-hover:text-[#79d4dc]" />
+                </a>
+
+                <a
+                  href="https://maps.google.com/?q=Mombasa+Tononoka+Wajir+Road"
+                  target="_blank"
+                  rel="noopener"
+                  class="contact-card group"
+                >
+                  <span class="contact-icon">
+                    <Icon name="tabler:map-pin" class="text-xl" />
+                  </span>
+                  <span>
+                    <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">Visit us</span>
+                    <span class="mt-1 block font-bold leading-5 text-white">Tononoka, Wajir Road, Mombasa</span>
+                  </span>
+                  <Icon name="tabler:arrow-up-right" class="ml-auto shrink-0 text-slate-500 transition group-hover:text-[#79d4dc]" />
                 </a>
               </div>
-            </div>
 
-            <!-- Location -->
-            <div
-              class="flex items-start gap-4 p-6 bg-white dark:bg-gray-800 rounded-xl border border-gray-200 dark:border-gray-700 hover:border-[#5cc6d0] hover:shadow-lg transition-all duration-300"
-            >
-              <div class="flex-shrink-0">
-                <div
-                  class="flex items-center justify-center w-12 h-12 rounded-lg bg-gradient-to-br from-[#5cc6d0]/20 to-purple-500/20"
-                >
-                  <Icon name="tabler:map-pin" class="text-2xl text-[#5cc6d0]" />
+              <div class="mt-9 border-t border-white/10 pt-7">
+                <p class="mb-4 text-sm font-semibold text-slate-300">Follow our work</p>
+                <div class="flex gap-3">
+                  <a href="#" aria-label="Twitter" class="social-button">
+                    <Icon name="tabler:brand-twitter" class="text-lg" />
+                  </a>
+                  <a href="#" aria-label="Instagram" class="social-button">
+                    <Icon name="tabler:brand-instagram" class="text-lg" />
+                  </a>
+                  <a href="#" aria-label="TikTok" class="social-button">
+                    <Icon name="tabler:brand-tiktok" class="text-lg" />
+                  </a>
                 </div>
               </div>
+            </div>
+          </aside>
+
+          <div class="px-6 py-9 sm:px-9 sm:py-10 lg:px-12 lg:py-12">
+            <div class="mb-7 flex items-center justify-between">
               <div>
-                <h4 class="font-semibold text-gray-900 dark:text-white mb-1">
-                  Location
-                </h4>
-                <p class="text-gray-600 dark:text-gray-300">
-                  Mombasa, Tononoka Opp. Noble Ballroom Hall<br />
-                  Wajir Road, Moons
-                </p>
+                <p class="text-xs font-bold uppercase tracking-[0.18em] text-[#16818a] dark:text-[#79d4dc]">Project details</p>
+                <h3 class="mt-1 text-2xl font-bold text-slate-950 dark:text-white">Send us a message</h3>
               </div>
-            </div>
-          </div>
-
-          <!-- Social Links -->
-          <div
-            data-aos="fade-up"
-            class="pt-6 border-t border-gray-200 dark:border-gray-700"
-          >
-            <h4 class="font-semibold text-gray-900 dark:text-white mb-4">
-              Follow Us
-            </h4>
-            <div class="flex gap-4">
-              <a
-                href="#"
-                class="w-12 h-12 flex items-center justify-center rounded-lg bg-gradient-to-br from-[#5cc6d0]/10 to-purple-500/10 text-[#5cc6d0] hover:bg-gradient-to-br hover:from-[#5cc6d0] hover:to-purple-500 hover:text-white transition-all duration-300"
-              >
-                <Icon name="tabler:brand-twitter" class="text-xl" />
-              </a>
-              <a
-                href="#"
-                class="w-12 h-12 flex items-center justify-center rounded-lg bg-gradient-to-br from-[#5cc6d0]/10 to-purple-500/10 text-[#5cc6d0] hover:bg-gradient-to-br hover:from-[#5cc6d0] hover:to-purple-500 hover:text-white transition-all duration-300"
-              >
-                <Icon name="tabler:brand-instagram" class="text-xl" />
-              </a>
-              <a
-                href="#"
-                class="w-12 h-12 flex items-center justify-center rounded-lg bg-gradient-to-br from-[#5cc6d0]/10 to-purple-500/10 text-[#5cc6d0] hover:bg-gradient-to-br hover:from-[#5cc6d0] hover:to-purple-500 hover:text-white transition-all duration-300"
-              >
-                <Icon name="tabler:brand-tiktok" class="text-xl" />
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact Form -->
-        <div
-          data-aos="fade-up"
-          class="bg-white dark:bg-gray-800 p-8 lg:p-10 rounded-2xl border border-gray-200 dark:border-gray-700 shadow-lg hover:shadow-xl transition-shadow duration-300"
-        >
-          <form class="space-y-6">
-            <!-- Name -->
-            <div>
-              <label
-                class="block text-sm font-semibold text-gray-900 dark:text-white mb-2"
-              >
-                Full Name
-              </label>
-              <input
-                type="text"
-                placeholder="John Doe"
-                class="input-field w-full"
-              />
-            </div>
-
-            <!-- Email -->
-            <div>
-              <label
-                class="block text-sm font-semibold text-gray-900 dark:text-white mb-2"
-              >
-                Email Address
-              </label>
-              <input
-                type="email"
-                placeholder="john@example.com"
-                class="input-field w-full"
-              />
-            </div>
-
-            <!-- Phone -->
-            <div>
-              <label
-                class="block text-sm font-semibold text-gray-900 dark:text-white mb-2"
-              >
-                Phone Number
-              </label>
-              <input
-                type="tel"
-                placeholder="+254 7XX XXX XXX"
-                class="input-field w-full"
-              />
-            </div>
-
-            <!-- File Upload -->
-            <div>
-              <label
-                class="block text-sm font-semibold text-gray-900 dark:text-white mb-2"
-              >
-                Upload Design File
-              </label>
-              <div class="relative">
-                <input
-                  type="file"
-                  class="input-field w-full cursor-pointer file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-gradient-to-r file:from-[#5cc6d0] file:to-purple-500 file:text-white hover:file:opacity-90"
-                />
-              </div>
-            </div>
-
-            <!-- Message -->
-            <div>
-              <label
-                class="block text-sm font-semibold text-gray-900 dark:text-white mb-2"
-              >
-                Message
-              </label>
-              <textarea
-                placeholder="Tell us about your project..."
-                rows="5"
-                class="input-field w-full resize-none"
-              ></textarea>
-            </div>
-
-            <!-- Submit Button -->
-            <button type="submit" class="btn-primary w-full group">
-              <span class="flex items-center justify-center gap-2">
-                Send Message
-                <Icon
-                  name="tabler:send"
-                  class="text-lg group-hover:translate-x-1 transition-transform"
-                />
+              <span class="hidden items-center gap-2 rounded-full bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-700 sm:flex dark:bg-emerald-950/40 dark:text-emerald-300">
+                <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+                Replies within 24h
               </span>
-            </button>
+            </div>
 
-            <!-- Consent -->
-            <p class="text-xs text-gray-600 dark:text-gray-400 text-center">
-              By submitting this form, you agree to our privacy policy
-            </p>
-          </form>
+            <form class="space-y-5" @submit.prevent="submitForm">
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="contact-name" class="form-label">Full name</label>
+                  <input id="contact-name" v-model="form.name" type="text" required placeholder="John Doe" class="form-input" />
+                </div>
+                <div>
+                  <label for="contact-email" class="form-label">Email address</label>
+                  <input id="contact-email" v-model="form.email" type="email" required placeholder="john@example.com" class="form-input" />
+                </div>
+              </div>
+
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="contact-phone" class="form-label">Phone number</label>
+                  <input id="contact-phone" v-model="form.phone" type="tel" placeholder="+254 7XX XXX XXX" class="form-input" />
+                </div>
+                <div>
+                  <label for="contact-service" class="form-label">I’m interested in</label>
+                  <select id="contact-service" v-model="form.service" class="form-input">
+                    <option value="">Select a service</option>
+                    <option>Business cards</option>
+                    <option>Marketing materials</option>
+                    <option>Banners & signage</option>
+                    <option>Branded merchandise</option>
+                    <option>Logo & branding</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-message" class="form-label">Tell us about your project</label>
+                <textarea
+                  id="contact-message"
+                  v-model="form.message"
+                  required
+                  placeholder="Size, quantity, deadline, and any other details..."
+                  rows="4"
+                  class="form-input resize-none"
+                ></textarea>
+              </div>
+
+              <label class="upload-box">
+                <input type="file" class="sr-only" @change="handleFile" />
+                <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#e5f7f8] text-[#16818a] dark:bg-slate-800 dark:text-[#79d4dc]">
+                  <Icon name="tabler:paperclip" class="text-xl" />
+                </span>
+                <span class="min-w-0">
+                  <span class="block font-bold text-slate-800 dark:text-slate-100">
+                    {{ fileName || "Attach a design file" }}
+                  </span>
+                  <span class="mt-0.5 block text-xs text-slate-500 dark:text-slate-400">PDF, PNG or JPG up to 10MB</span>
+                </span>
+                <Icon name="tabler:upload" class="ml-auto text-slate-400" />
+              </label>
+
+              <button type="submit" class="send-button group">
+                <span>{{ submitted ? "Message sent!" : "Send message" }}</span>
+                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/15">
+                  <Icon :name="submitted ? 'tabler:check' : 'tabler:arrow-up-right'" class="text-lg transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </span>
+              </button>
+            </form>
+          </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 </template>
 
-<script setup></script>
+<script setup>
+const form = ref({
+  name: "",
+  email: "",
+  phone: "",
+  service: "",
+  message: "",
+});
 
-<style lang="scss" scoped></style>
+const fileName = ref("");
+const submitted = ref(false);
+
+function handleFile(event) {
+  fileName.value = event.target.files?.[0]?.name || "";
+}
+
+function submitForm() {
+  submitted.value = true;
+  window.setTimeout(() => {
+    form.value = { name: "", email: "", phone: "", service: "", message: "" };
+    fileName.value = "";
+    submitted.value = false;
+  }, 2500);
+}
+</script>
+
+<style scoped>
+@reference "../../assets/css/index.css";
+
+.contact-card {
+  @apply flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.07] p-4 transition duration-300 hover:-translate-y-0.5 hover:border-[#79d4dc]/40 hover:bg-white/[0.11];
+}
+
+.contact-icon {
+  @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#5cc6d0] text-[#102b33];
+}
+
+.social-button {
+  @apply flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-slate-300 transition duration-300 hover:border-[#79d4dc] hover:bg-[#79d4dc] hover:text-[#102b33];
+}
+
+.form-label {
+  @apply mb-2 block text-sm font-bold text-slate-700 dark:text-slate-200;
+}
+
+.form-input {
+  @apply w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-sm text-slate-900 outline-none transition duration-200 placeholder:text-slate-400 focus:border-[#5cc6d0] focus:bg-white focus:ring-4 focus:ring-[#5cc6d0]/10 dark:border-slate-700 dark:bg-slate-800 dark:text-white dark:focus:border-[#5cc6d0] dark:focus:bg-slate-800;
+}
+
+.upload-box {
+  @apply flex cursor-pointer items-center gap-3 rounded-xl border border-dashed border-slate-300 bg-slate-50/70 px-4 py-3 transition hover:border-[#5cc6d0] hover:bg-[#f1fbfb] dark:border-slate-700 dark:bg-slate-800/50 dark:hover:border-[#5cc6d0];
+}
+
+.send-button {
+  @apply flex w-full items-center justify-between rounded-xl bg-[#16818a] px-5 py-3 font-bold text-white shadow-lg shadow-[#16818a]/20 transition duration-300 hover:bg-[#102f36] hover:shadow-xl active:scale-[0.99] dark:bg-[#5cc6d0] dark:text-[#102b33];
+}
+</style>

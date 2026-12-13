@@ -1,18 +1,8 @@
 <template>
   <!-- ========== FOOTER ========== -->
   <footer
-    class="bg-gradient-to-br from-gray-900 via-gray-800 to-black dark:from-gray-950 dark:via-gray-900 dark:to-black text-white relative overflow-hidden"
+    class="relative overflow-hidden bg-[#102b33] text-white dark:bg-[#0b2026]"
   >
-    <!-- Animated Background -->
-    <div class="absolute inset-0 opacity-5">
-      <div
-        class="absolute top-0 left-0 w-96 h-96 bg-[#5cc6d0] rounded-full mix-blend-multiply filter blur-3xl"
-      ></div>
-      <div
-        class="absolute bottom-0 right-0 w-96 h-96 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl"
-      ></div>
-    </div>
-
     <div class="relative">
       <!-- Main Footer Content -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
@@ -34,25 +24,25 @@
             <div class="flex gap-4">
               <a
                 href="#"
-                class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
+                class="w-10 h-10 flex items-center justify-center rounded-lg border border-white/15 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
               >
                 <Icon name="tabler:brand-twitter" class="text-lg" />
               </a>
               <a
                 href="#"
-                class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
+                class="w-10 h-10 flex items-center justify-center rounded-lg border border-white/15 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
               >
                 <Icon name="tabler:brand-instagram" class="text-lg" />
               </a>
               <a
                 href="#"
-                class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
+                class="w-10 h-10 flex items-center justify-center rounded-lg border border-white/15 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
               >
                 <Icon name="tabler:brand-tiktok" class="text-lg" />
               </a>
               <a
                 href="#"
-                class="w-10 h-10 flex items-center justify-center rounded-lg bg-white/10 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
+                class="w-10 h-10 flex items-center justify-center rounded-lg border border-white/15 hover:bg-gradient-to-r hover:from-[#5cc6d0] hover:to-purple-500 text-gray-400 hover:text-white transition-all duration-300"
               >
                 <Icon name="tabler:brand-linkedin" class="text-lg" />
               </a>
